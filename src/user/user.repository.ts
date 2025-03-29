@@ -7,18 +7,22 @@ export class UserRepository {
     constructor() {}
 
     async create(data: CreateUserDto) {
-        return await prisma.user.create({ data: data });
+        return await prisma.account.create({ data: data });
     }
 
     async findAll() {
-        return await prisma.user.findMany();
+        return await prisma.account.findMany();
     }
 
     async findOne(id: string) {
-        return await prisma.user.findUnique({ where: { id } });
+        return await prisma.account.findUnique({ where: { id } });
+    }
+
+    async findOneByEmail(email: string) {
+        return await prisma.account.findUnique({ where: { email } });
     }
 
     async delete(id: string) {
-        return await prisma.user.delete({ where: { id } });
+        return await prisma.account.delete({ where: { id } });
     }
 }

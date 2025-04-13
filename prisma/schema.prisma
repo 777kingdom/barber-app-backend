@@ -16,4 +16,37 @@ model Account {
   firstName     String
   lastName      String
   password      String
+  balance       Float     @default(0)
+  accountType   String    @default("Usuário")
+  createdAt     DateTime  @default(now())
+}
+
+model Product {
+  id            String    @id @default(uuid(7))
+  accountId     String
+  name          String
+  duration      Int
+  price         Float
+  createdAt     DateTime  @default(now())
+}
+
+model Appointment {
+  id              String    @id @default(uuid(7))
+  accountId       String
+  productId       String
+  clientId        String
+  clientFirstName String
+  clientLastName  String
+  date            DateTime
+  createdAt       DateTime  @default(now())
+}
+
+model Statement {
+  id            String    @id @default(uuid(7))
+  accountId     String
+  amount        Float
+  category      String
+  description   String
+  method        String
+  createdAt     DateTime  @default(now())
 }

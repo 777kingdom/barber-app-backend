@@ -5,6 +5,8 @@ import { AuthModule } from './auth/auth.module';
 import { ProductModule } from './product/product.module';
 import { AppointmentModule } from './appointment/appointment.module';
 import { StatementModule } from './statement/statement.module';
+import { StockModule } from './stock/stock.module';
+import { AddressModule } from './address/address.module';
 
 @Module({
     imports: [
@@ -12,7 +14,9 @@ import { StatementModule } from './statement/statement.module';
         UserModule, 
         ProductModule, 
         AppointmentModule, 
-        StatementModule
+        StatementModule,
+        StockModule,
+        AddressModule
     ],
     controllers: [AppController],
     providers: [],

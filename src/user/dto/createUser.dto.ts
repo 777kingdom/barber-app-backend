@@ -1,7 +1,7 @@
 export class CreateUserDto {
     email: string;
-    cpf: string;
+    name: string;
     password: string;
-    firstName: string;
-    lastName: string;
+    accountType: string;
+    code?: string | "Nenhum";
 }

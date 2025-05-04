@@ -12,13 +12,27 @@ datasource db {
 model Account {
   id            String    @id @default(uuid(7))
   email         String    @unique
-  cpf           String    @unique
-  firstName     String
-  lastName      String
+  name          String?
   password      String
+  address       Address?
+  code          String    @default("Nenhum")
   balance       Float     @default(0)
   accountType   String    @default("Usuário")
   createdAt     DateTime  @default(now())
+}
+
+model Address {
+  id            String    @id @default(uuid(7))
+  account       Account   @relation(fields: [accountId], references: [id])
+  accountId     String    @unique
+  street        String
+  zipcode       String
+  city          String
+  state         String
+  country       String
+  neighborhood  String
+  number        Int?
+  complement    String?
 }
 
 model Product {
@@ -35,8 +49,7 @@ model Appointment {
   accountId       String
   productId       String
   clientId        String
-  clientFirstName String
-  clientLastName  String
+  clientName      String
   date            DateTime
   createdAt       DateTime  @default(now())
 }
@@ -48,5 +61,14 @@ model Statement {
   category      String
   description   String
   method        String
+  createdAt     DateTime  @default(now())
+}
+
+model Stock {
+  id            String    @id @default(uuid(7))
+  accountId     String
+  name          String
+  quantity      Int
+  price         Float
   createdAt     DateTime  @default(now())
 }

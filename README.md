@@ -31,7 +31,7 @@ ZIPCODE_KEY="YOUR_ZIPCODE_KEY_HERE"
 
 Edite `DATABASE_URL` com base nas informações do seu banco de dados, use a documentação do Prisma como referência: [Clique aqui](https://pris.ly/d/connection-strings)
 
-Para o `JWT_SECRET_KEY`, sugiro que você faça decode de algum texto para base64 ou SHA-256, existem várias ferramentas online para isso.
+Para o `JWT_SECRET_KEY`, sugiro que você faça encode de algum texto para base64 ou SHA-256, existem várias ferramentas online para isso.
 
 `ZIPCODE_API_URL` não deve ser alterado.
 

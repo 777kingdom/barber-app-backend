@@ -22,10 +22,10 @@ Com os passos 1 e 2 finalizados, é hora de rodar o backend em sua máquina. Par
 #### Editando as configurações:
 Crie um arquivo chamado `.env` na raíz do `barber-app-backend` e cole o seguinte:
 
-```json
-DATABASE_URL="postgresql://johndoe:randompassword@localhost:5432/mydb?schema=public
-JWT_SECRET_KEY="YOUR_JWT_KEY_HERE"  
-ZIPCODE_API_URL="https://app.zipcodebase.com"  
+```dotenv
+DATABASE_URL="postgresql://johndoe:randompassword@localhost:5432/mydb?schema=public"
+JWT_SECRET_KEY="YOUR_JWT_KEY_HERE"
+ZIPCODE_API_URL="https://app.zipcodebase.com"
 ZIPCODE_KEY="YOUR_ZIPCODE_KEY_HERE"
 ```
 

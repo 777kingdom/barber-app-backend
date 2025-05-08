@@ -9,7 +9,7 @@ Precisaremos das seguintes ferramentas/programas:
 3. PostgreSQL ou qualquer banco de dados a sua escolha
 
 ## 1. Clonando o repositório
-Para começar, você deve clonar este projeto em seu computador, para isso você abrirá o terminal e digitará o seguinte comando: `https://github.com/axmfs/barber-app-backend.git`
+Para começar, você deve clonar este projeto em seu computador, para isso você abrirá o terminal e digitará o seguinte comando: `git clone https://github.com/axmfs/barber-app-backend.git`
 
 Este comando criará uma pasta chamada `barber-app-backend` onde você o executou.
 

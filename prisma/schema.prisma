@@ -15,6 +15,7 @@ model Account {
   name          String?
   password      String
   address       Address?
+  image         String?
   code          String    @default("Nenhum")
   balance       Float     @default(0)
   accountType   String    @default("Usuário")

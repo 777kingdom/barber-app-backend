@@ -7,16 +7,24 @@ import { AppointmentModule } from './appointment/appointment.module';
 import { StatementModule } from './statement/statement.module';
 import { StockModule } from './stock/stock.module';
 import { AddressModule } from './address/address.module';
+import { ConfigModule } from '@nestjs/config';
+import { StripeModule } from './stripe/stripe.module';
+import { FilesModule } from './files/files.module';
 
 @Module({
     imports: [
+        ConfigModule.forRoot({
+            isGlobal: true,
+        }),
+        StripeModule,
+        FilesModule,
         AuthModule, 
         UserModule, 
         ProductModule, 
-        AppointmentModule, 
+        AppointmentModule,
         StatementModule,
         StockModule,
-        AddressModule
+        AddressModule,
     ],
     controllers: [AppController],
     providers: [],

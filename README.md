@@ -27,11 +27,17 @@ DATABASE_URL="postgresql://johndoe:randompassword@localhost:5432/mydb?schema=pub
 JWT_SECRET_KEY="YOUR_JWT_KEY_HERE"
 ZIPCODE_API_URL="https://app.zipcodebase.com"
 ZIPCODE_KEY="YOUR_ZIPCODE_KEY_HERE"
+STRIPE_SECRET_KEY="YOUR_STRIPE_SECRET_KEY_HERE"
+STRIPE_PUBLISHABLE_KEY="YOUR_PUBLISHABLE_STRIPE_KEY_HERE"
 ```
 
 Edite `DATABASE_URL` com base nas informações do seu banco de dados, use a documentação do Prisma como referência: [Clique aqui](https://pris.ly/d/connection-strings)
 
 Para o `JWT_SECRET_KEY`, sugiro que você faça encode de algum texto para base64 ou SHA-256, existem várias ferramentas online para isso.
+
+Edite `STRIPE_SECRET_KEY` colando a chave secreta que começa com `sk_` no Dashboard da Stripe.
+
+Edite `STRIPE_PUBLISHABLE_KEY` colando a publishable key que começa com `pk_` no Dashboard da Stripe.
 
 `ZIPCODE_API_URL` não deve ser alterado.
 
